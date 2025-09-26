@@ -1,0 +1,24 @@
+body {
+    margin-left: 60px;
+}
+header {
+    font-weight: bold;
+}
+
+section {
+    display: flex;
+    flex-direction: column;
+}
+
+section:last-of-type {
+    display: flex;
+    flex-direction: column;
+}
+
+.ul2 {
+    list-style-type: circle;
+}
+
+.ul3 {
+    list-style-type: square;
+}
